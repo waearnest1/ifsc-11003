@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>IFSC 11003 - Prototype</title>
+  <meta charset="UTF-8">
+  <meta name="description" content="Keyword rich narrative on site purpose">
+  <meta name="author" content="William Earnest">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Relief&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@accessible360/accessible-slick@1.0.1/slick/slick.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@accessible360/accessible-slick@1.0.1/slick/accessible-slick-theme.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+  <a class="visually-hidden" href="#main-content">Skip to main content</a>
+
+  <header class="primary">
+    <h1><a href="index.html">Have you seen this man?</a></h1>
+    <p class="subtitle">There is a man behind the tree.</p>
+
+    <nav class="primary container" aria-label="Primary">
+      <ul>
+        <li><a href="#">Link 1</a></li>
+        <li><a href="#">Link 2</a></li>
+        <li><a href="#">Link 3</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" class="container">
+    <section id="content">
+      <h2>Well, he seems to be happy to see you.</h2>
+      <p>
+        Or maybe he isn't. After all, there is no man behind this tree. There maybe isn't a tree to begin with- did you already forget? Well. That's alright, he forgot too.
+      </p>
+    </section>
+
+    <section id="blog" aria-labelledby="recent-posts">
+      <h2 id="recent-posts">Recent sightings</h2>
+
+      <article class="post">
+        <header>
+          <time class="post-date" datetime="2018-10-31">October 31st, 201X</time>
+          <figure>
+            <img src="https://deltarune.wiki/images/Man_overworld_tree.gif?cb=15l8og&amp;h=thumb.php&amp;f=Man_overworld_tree.gif" alt="Placeholder image">
+            <figcaption>A Tree</figcaption>
+          </figure>
+          <h3><a href="#" rel="bookmark">First</a></h3>
+        </header>
+
+        <p>
+          A room between. Lost, lost where the forest would grow. The children followed the pointed tail.
+        </p>
+
+        <footer class="post-meta">
+          Posted by <a href="#">[REDACTED]</a>
+        </footer>
+      </article>
+
+      <article class="post">
+        <header>
+          <time class="post-date" datetime="2025-06-04">June 4th, 202X</time>
+          <figure>
+            <img src="https://deltarune.wiki/images/Man_overworld_retro_tree.gif?cb=q0v7q6&amp;h=thumb.php&amp;f=Man_overworld_retro_tree.gif" alt="Placeholder image">
+            <figcaption>Man country</figcaption>
+          </figure>
+          <h3><a href="#" rel="bookmark">Second</a></h3>
+        </header>
+
+        <p>
+          Once upon a time, the whole world looked like this. Do you think so? ...really? You believe something so absurd? I'm happy to hear it.
+        </p>
+
+        <footer class="post-meta">
+          Posted by <a href="#">Post Author</a>
+        </footer>
+      </article>
+
+      <article class="post">
+        <header>
+          <time class="post-date" datetime="2025-06-05">June 5th, 202X</time>
+          <figure>
+            <img src="https://deltarune.wiki/images/thumb/Therapy_room_location.png/220px-Therapy_room_location.png.webp?cb=o7hrvo&amp;h=thumb.php&amp;f=Therapy_room_location.png" alt="Placeholder image">
+            <figcaption>Don't you remember this?</figcaption>
+          </figure>
+          <h3><a href="#" rel="bookmark">Third</a></h3>
+        </header>
+
+        <p>
+          They began to sketch what was behind the tree. It took many attempts, as they drew their hand began to falter and lines began to err. When they were done, the canvas was covered in a monochrome smear of all the failed sketches layered ontop of eachother. Then, a tree was drawn over it.
+        </p>
+
+        <footer class="post-meta">
+          Posted by <a href="#">Post Author</a>
+        </footer>
+      </article>
+    </section>
+
+    <section id="slideshow" class="container" aria-label="Galaxy slideshow">
+      <div class="gallery fade">
+        <div><img src="assets/img/1.jpg" alt="Galaxy 1"></div>
+        <div><img src="assets/img/2.jpg" alt="Galaxy 2"></div>
+        <div><img src="assets/img/3.jpg" alt="Galaxy 3"></div>
+        <div><img src="assets/img/4.jpg" alt="Galaxy 4"></div>
+      </div>
+    </section>
+  </main>
+
+  <aside aria-label="Sidebar">
+    <div class="container">
+      <article class="widget">
+        <header>
+          <h2>Will you forget me?</h2>
+        </header>
+        <p>
+          How wonderful.
+          <a href="#">Forget again &raquo;</a>
+        </p>
+        <footer>*You got the Egg</footer>
+      </article>
+
+      <article class="widget">
+        <header>
+          <h2>You have many times before.</h2>
+        </header>
+        <p>
+          Please take this egg to remember me by. I shall remember your kindness, even if I forget myself.
+          <a href="#">Read More &raquo;</a>
+        </p>
+        <footer>But there wasn't a man behind the tree.</footer>
+      </article>
+    </div>
+  </aside>
+
+  <footer class="primary">
+    <p>&copy; 2026 William Earnest</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@accessible360/accessible-slick@1.0.1/slick/slick.min.js"></script>
+  <script>
+    $(document).ready(function() {
+      $('#slideshow .gallery').slick({
+        dots: false,
+        infinite: true,
+        speed: 500,
+        fade: true,
+        slide: 'div',
+        autoplay: true,
+        autoplaySpeed: 5000,
+        useAutoplayToggleButton: true,
+        cssEase: 'linear'
+      });
+    });
+  </script>
+</body>
+
+</html>

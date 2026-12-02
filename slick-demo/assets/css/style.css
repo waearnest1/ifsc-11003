@@ -1,0 +1,237 @@
+/* ---------------Box Sizing----------------- */
+html {
+  box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+/* --------------Utility Classes ---------------- */
+
+/* Skip link utility: hidden until focused */
+.visually-hidden {
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+/* Make skip link visible when keyboard users tab to it */
+.visually-hidden:focus,
+.visually-hidden:focus-visible {
+  clip: auto;
+  height: auto;
+  width: auto;
+  margin: 0;
+  padding: 10px 14px;
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  background: #000000;
+  color: #ffffff;
+  z-index: 9999;
+  border-radius: 6px;
+}
+
+/* ------------------ Global Styles --------------------- */
+
+body {
+  font-family: "Comic Relief", sans-serif;
+  margin: 0;
+  background-color: #000000;
+  color: #ff0000;
+}
+
+header.primary {
+  background-color: #000000;
+  color: #ff0000;
+  text-align: center;
+  text-shadow: 2px 2px #000000;
+  /* Longform */
+  padding-top: 40px;
+  padding-right: 40px;
+  padding-bottom: 40px;
+  padding-left: 40px;
+  /* Single Value */
+  padding: 40px;
+  /* T/R/B/L */
+  padding: 40px 40px 20px 40px;
+  /* T/B | L/R */
+  padding: 20px 40px;
+}
+
+header.primary a {
+  color: #ff0000;
+  text-decoration: none;
+}
+
+header.primary h1 {
+  font-size: 2.4rem;
+  margin: 0;
+}
+
+header.primary p.subtitle {
+  font-size: 1.3rem;
+  margin: 10px 0 20px;
+  letter-spacing: .2px;
+}
+
+nav.primary ul {
+  padding: 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+nav.primary ul li {
+  list-style-type: none;
+}
+
+nav.primary ul li a {
+  background-color: rgba(223, 218, 218, 0.4);
+  padding: 5px 7.5px;
+  border: 2px solid #000000;
+  border-radius: 8px;
+  transition: .5s;
+}
+
+nav.primary ul li a:hover {
+  background-color: rgba(0, 0, 0, .8);
+}
+
+/* Center the page content */
+.container {
+  width: 80vw;
+  max-width: 960px;
+  margin: 40px auto;
+}
+
+/* Keep images within their containers */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Introduction */
+#content {
+  line-height: 1.6;
+}
+
+/* Arrange posts in three columns */
+#blog {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+#blog > h2 {
+  grid-column: 1 / -1;
+}
+
+.post {
+  padding: 20px;
+  border: 1px solid #801d1d;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(175, 0, 0, 0.15);
+  color: #ff0101;
+}
+
+.post figure {
+  margin: 15px 0;
+}
+
+.post figure img {
+  display: block;
+  width: 100%;
+}
+
+.post figcaption,
+.post-date,
+.post-meta {
+  font-size: 0.85rem;
+  color: #ff0505;
+}
+
+.post p {
+  line-height: 1.5;
+}
+
+/* Slideshow */
+#slideshow {
+  width: 70vw;
+  max-width: 700px;
+}
+
+#slideshow img {
+  display: block;
+  width: 100%;
+}
+
+#slideshow .slick-autoplay-toggle-button,
+#slideshow .slick-prev .slick-prev-icon,
+#slideshow .slick-next .slick-next-icon,
+#slideshow .slick-dots li button .slick-dot-icon {
+  color: #ffffff;
+}
+
+#slideshow button:focus-visible {
+  outline: 2px solid #ff0000;
+  outline-offset: 3px;
+}
+
+/* Sidebar */
+aside {
+  background-color: #000000;
+  padding: 20px 0;
+  color: #ff0000;
+}
+
+aside .container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+.widget p {
+  line-height: 1.5;
+}
+
+/* Page footer */
+footer.primary {
+  background-color: #242424;
+  color: #ff0000;
+  text-align: center;
+  padding: 20px;
+}
+
+footer.primary p {
+  margin: 0;
+}
+
+/* Stack content on smaller screens */
+@media screen and (max-width: 700px) {
+  #blog,
+  aside .container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  nav.primary ul {
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 15px;
+  }
+
+  nav.primary a {
+    display: block;
+  }
+}
