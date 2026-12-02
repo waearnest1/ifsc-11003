@@ -1,0 +1,112 @@
+/* Box sizing */
+html {
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+/* Show the skip link when it receives keyboard focus */
+.visually-hidden:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 4px;
+}
+
+/* Page colors and typography */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #faf5ef;
+  color: #292421;
+}
+
+.container {
+  width: 90%;
+  max-width: 960px;
+  margin: 40px auto;
+}
+
+/* Header, navigation, and footer */
+.primary {
+  background-color: #743725;
+  color: #fff;
+  text-align: center;
+  padding: 24px 16px;
+}
+
+.primary a {
+  color: inherit;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  padding: 0;
+  list-style: none;
+}
+
+#theme-toggle {
+  font: inherit;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+/* Rover sections and photos */
+main section {
+  margin-bottom: 24px;
+  padding: 24px;
+  border: 1px solid #c9ad9a;
+  border-radius: 8px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+figure {
+  margin: 16px 0;
+}
+
+figcaption {
+  margin-top: 6px;
+  font-size: 0.9rem;
+}
+
+/* Dark mode */
+body.dark-mode {
+  background-color: #1e1a18;
+  color: #f5eee8;
+}
+
+body.dark-mode .primary {
+  background-color: #47271f;
+}
+
+body.dark-mode main a {
+  color: #ffc4a8;
+}
+
+@media (max-width: 600px) {
+  main section {
+    padding: 16px;
+  }
+}
